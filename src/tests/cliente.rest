@@ -1,0 +1,73 @@
+## Verbo GET - listar todos
+GET http://127.0.0.1:8000/cliente/ HTTP/1.1
+
+###
+
+## Verbo GET - listar um
+GET http://127.0.0.1:8000/cliente/2 HTTP/1.1
+
+###
+
+## Verbo POST - adicionar
+POST http://127.0.0.1:8000/cliente/ HTTP/1.1
+content-type: application/json
+
+{
+  "nome": "João Souza Silva",
+  "cpf": "12345688900",
+  "telefone": "999998888"
+}
+
+###
+
+## POST - cliente 2
+POST http://127.0.0.1:8000/cliente/
+content-type: application/json
+
+{
+  "nome": "Ana Costa",
+  "cpf": "98765432102",
+  "telefone": "11955555555"
+}
+
+###
+## POST - cliente 3
+POST http://127.0.0.1:8000/cliente/
+content-type: application/json
+
+{
+  "nome": "Carlos Pereira",
+  "cpf": "11122233344",
+  "telefone": "11966666666"
+}
+
+###
+
+## POST - cliente 4
+POST http://127.0.0.1:8000/cliente/
+content-type: application/json
+
+{
+  "nome": "Maria Oliveira",
+  "cpf": "55566677788",
+  "telefone": "11977777777"
+}
+
+###
+
+## Verbo PUT - atualizar
+PUT http://127.0.0.1:8000/cliente/1 HTTP/1.1
+content-type: application/json
+
+{
+  "nome": "João da Silva",
+  "cpf": "12345678900",
+  "telefone": "999997777"
+}
+
+###
+
+## Verbo DELETE - excluir
+DELETE http://127.0.0.1:8000/cliente/1 HTTP/1.1
+
+#Franciele Maia

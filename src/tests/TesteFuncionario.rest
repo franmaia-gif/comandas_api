@@ -1,0 +1,74 @@
+## Verbo GET - listar todos
+GET http://127.0.0.1:8000/funcionario/ HTTP/1.1
+
+###
+
+## Verbo GET - listar um
+GET http://127.0.0.1:8000/funcionario/1 HTTP/1.1
+
+###
+
+## Verbo POST - adicionar
+POST http://127.0.0.1:8000/funcionario/ HTTP/1.1
+content-type: application/json
+
+{
+  "nome": "Luciano Coelho",
+  "matricula": "lu12335",
+  "cpf": "1",
+  "telefone": "tel3283738",
+  "grupo": 1,
+  "senha": "ee29eb4a8725f8278aac4320e7"
+}
+
+###
+
+## POST - adicionar funcionário 2
+POST http://127.0.0.1:8000/funcionario/
+content-type: application/json
+
+{
+  "nome": "Maria Souza",
+  "matricula": "ma45678",
+  "cpf": "12345678902",
+  "telefone": "11988888888",
+  "grupo": 2,
+  "senha": "abc456"
+}
+
+###
+
+## POST - adicionar funcionário 3
+POST http://127.0.0.1:8000/funcionario/
+content-type: application/json
+
+{
+  "nome": "Carlos Silva",
+  "matricula": "ca78910",
+  "cpf": "12345678903",
+  "telefone": "11977777777",
+  "grupo": 1,
+  "senha": "abc789"
+}
+
+###
+
+## Verbo PUT - atualiza
+PUT http://127.0.0.1:8000/funcionario/2 HTTP/1.1
+content-type: application/json
+
+{
+  "nome": "Maria de Souza",
+  "matricula": "ma45678",
+  "cpf": "12345678902",
+  "telefone": "11988888888",
+  "grupo": 2,
+  "senha": "abc456"
+}
+
+###
+
+## Verbo DELETE - excluir
+DELETE http://127.0.0.1:8000/funcionario/3 HTTP/1.1
+
+#Franciele Maia
